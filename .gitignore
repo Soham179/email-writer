@@ -1,0 +1,15 @@
+# React
+email-writer-frontend/node_modules/
+email-writer-frontend/build/
+
+# Spring Boot
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# API Key - Never push this
+**/application.properties
